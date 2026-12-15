@@ -665,6 +665,16 @@
       animation: spkGlint var(--spin, 4.5s) ease-in-out var(--tdelay, 0s) infinite !important; transform-origin: 50% 50%; }
     .spk-fall.dust { border-radius: 50%; background: #FFF6DC; box-shadow: 0 0 4px 1px rgba(226,192,110,0.85); }
     @keyframes spkGlint { 0%, 100% { transform: scale(0.45) rotate(0deg); opacity: 0.35; } 42% { transform: scale(0.6) rotate(8deg); opacity: 0.55; } 50% { transform: scale(1.08) rotate(22deg); opacity: 1; } 58% { transform: scale(0.62) rotate(30deg); opacity: 0.55; } }
+
+    /* gold sparkle divider */
+    .rule-spark { width: 16px; height: 16px; display: inline-flex; }
+    .rule-spark svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 0 3px rgba(226,192,110,0.8)); animation: ruleTwinkle 3.2s ease-in-out infinite !important; transform-origin: 50% 50%; }
+    @keyframes ruleTwinkle { 0%,100% { transform: scale(0.85) rotate(0deg); opacity: 0.85; } 50% { transform: scale(1.12) rotate(20deg); opacity: 1; } }
+    /* keep the day (12) in the exact center of the card */
+    .card .date-block { width: 100%; }
+    .card .date-block .db-side { flex: 1 1 0 !important; min-width: 0 !important; }
+    .card .date-block .db-side:first-child { text-align: right; }
+    .card .date-block .db-side:last-child { text-align: left; }
 </style>
 </head>
 <body>
@@ -695,7 +705,7 @@
         <div class="names-rule">
           <div class="names-rule-line-l"></div>
           <div class="names-rule-dot"></div>
-          <div class="names-rule-flower">&#10047;</div>
+          <div class="names-rule-flower rule-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0 L13.4 10.6 L24 12 L13.4 13.4 L12 24 L10.6 13.4 L0 12 L10.6 10.6 Z" fill="#E2C06E"/><circle cx="12" cy="12" r="1.5" fill="#FFF6DC"/></svg></div>
           <div class="names-rule-dot"></div>
           <div class="names-rule-line-r"></div>
         </div>
