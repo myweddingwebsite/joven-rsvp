@@ -1,7 +1,7 @@
 # Wedding RSVP — Joven — 60th Birthday
 
 Cheers to 60 · Navy Blue, Gold & White
-Wedding: **September 12, 2027** · RSVP deadline: **June 15, 2027**
+Wedding: **September 12, 2027** · RSVP deadline: **July 15, 2027**
 
 This version runs on **Vercel Functions + Neon Postgres**, not Google Apps Script.
 The pages look and work the same way as the Apps Script version.
