@@ -966,7 +966,7 @@
       <div class="modal-scroll">
         <div class="modal-header">
           <div class="modal-names">Joven</div>
-          <span class="modal-tagline">with love &amp; gratitude &middot; 60th birthday &middot; 09.12.2027</span>
+          <span class="modal-tagline"><span style="white-space:nowrap">THE MILESTONE CELEBRATION &middot;</span> <span style="white-space:nowrap">60TH BIRTHDAY &middot; 09.12.2027</span></span>
         </div>
         <div class="modal-body">
           <h2 class="modal-title">Thank You</h2>
@@ -1214,7 +1214,7 @@
       document.getElementById('modalMessage').innerHTML = 'Your response has been received.<br>' + esc(msg || 'Thank you for celebrating this milestone with you.');
       summary = summary || {};
       var isAccept = summary.attendance === 'Joyfully Accepts';
-      var badge = '<span class="summary-badge ' + (isAccept ? 'accept' : 'decline') + '">' + (isAccept ? 'Joyfully Accepts' : 'Regretfully Declines') + '</span>';
+      var badge = '<span class="summary-badge ' + (isAccept ? 'accept' : 'decline') + '">' + (isAccept ? 'ATTENDING' : 'UNABLE TO ATTEND') + '</span>';
       var namesHtml = (summary.guestNames && summary.guestNames.length)
         ? '<ul class="summary-names">' + summary.guestNames.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul>'
         : '<span class="summary-value">—</span>';
